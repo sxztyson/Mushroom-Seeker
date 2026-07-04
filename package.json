@@ -1,0 +1,19 @@
+{
+  "name": "mushroom-island-finder",
+  "version": "1.0.0",
+  "description": "Minecraft Mushroom Island Seed Finder & Travel Portal Calculator CLI tool",
+  "main": "find-island.cjs",
+  "scripts": {
+    "start": "node find-island.cjs"
+  },
+  "keywords": [
+    "minecraft",
+    "mushroom island",
+    "seed",
+    "finder",
+    "coordinates",
+    "portal calculator"
+  ],
+  "author": "",
+  "license": "MIT"
+}
